@@ -1,0 +1,100 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "The Ultimate Google Ads Training Course",
+      "category": "marketing",
+      "price": "$100",
+      "instructor": "by Jerome Bell",
+      "image": "card_image/image-9.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Product Management Fundamentals",
+      "category": "management",
+      "price": "$480",
+      "instructor": "by Marvin McKinney",
+      "image": "card_image/image-8.jpg"
+    },
+    {
+      "id": 3,
+      "title": "HR Analytics & Compensation Analysis",
+      "category": "hr",
+      "price": "$200",
+      "instructor": "by Leslie Alexander",
+      "image": "card_image/image-6.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Brand Design & Logo Creation",
+      "category": "design",
+      "price": "$500",
+      "instructor": "by Guy Hawkins",
+      "image": "card_image/image-7.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Business Development Management",
+      "category": "management",
+      "price": "$400",
+      "instructor": "by Dianne Russell",
+      "image": "card_image/image-5.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Web Development Bootcamp 2024",
+      "category": "development",
+      "price": "$650",
+      "instructor": "by Cody Fisher",
+      "image": "card_image/image-4.jpg"
+    },
+    {
+      "id": 7,
+      "title": "How to Build a Powerful Brand Strategy",
+      "category": "marketing",
+      "price": "$320",
+      "instructor": "by Robert Fox",
+      "image": "card_image/image-3.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Graphic Design Masterclass",
+      "category": "design",
+      "price": "$420",
+      "instructor": "by Kathryn Murphy",
+      "image": "card_image/image-2.jpg"
+    },
+    {
+      "id": 9,
+      "title": "The Art of Public Speaking",
+      "category": "hr",
+      "price": "$280",
+      "instructor": "by Kristin Watson",
+      "image": "card_image/image.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Digital Marketing Fundamentals",
+      "category": "marketing",
+      "price": "$180",
+      "instructor": "by Albert Flores",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 11,
+      "title": "UI/UX Design Principles",
+      "category": "design",
+      "price": "$350",
+      "instructor": "by Eleanor Pena",
+      "image": "card_image/image-2.jpg"
+    },
+    {
+      "id": 12,
+      "title": "JavaScript Advanced Concepts",
+      "category": "development",
+      "price": "$520",
+      "instructor": "by Devon Lane",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+// Variables
+$primary-color: #FF3F3A;
+$secondary-color: #FF4242;
+$text-primary: #1E212C;
+$text-secondary: #9A9CA5;
+$text-light: #FFFFFF;
+$gray-300: #E5E8ED;
+$shadow-color: rgba(158, 158, 158, 0.1);
+$border-radius: 4px;
+$marketing-color: #03CEA4;
+$management-color: #5A87FC;
+$hr-color: #F89828;
+$design-color: #F52F6E;
+$development-color: #7772F1;
+$load-more-color: #424551;
+
+// Mixins
+@mixin responsive($breakpoint) {
+    @if $breakpoint == tablet {
+        @media (max-width: 992px) {
+            @content;
+        }
+    }
+    @if $breakpoint == mobile {
+        @media (max-width: 768px) {
+            @content;
+        }
+    }
+    @if $breakpoint == small-mobile {
+        @media (max-width: 480px) {
+            @content;
+        }
+    }
+}
+
+// Base styles
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: $text-primary;
+    background-color: #fff;
+    line-height: 1.5;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1230px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    flex: 1;
+}
+
+// Header block
+.header {
+    text-align: center;
+    padding: 22px 0 75px;
+
+    @include responsive(mobile) {
+        padding: 40px 0 30px;
+    }
+
+    &__subtitle {
+        font-weight: 700;
+        font-size: 16px;
+        color: $text-secondary;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+    }
+
+    &__title {
+        font-weight: 900;
+        font-size: 46px;
+        color: $text-primary;
+
+        @include responsive(mobile) {
+            font-size: 36px;
+        }
+
+        @include responsive(small-mobile) {
+            font-size: 28px;
+        }
+    }
+}
+
+// Controls block
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    @include responsive(mobile) {
+        flex-direction: column;
+        align-items: stretch;
+        margin-bottom: 40px;
+    }
+
+    &__categories {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+
+        @include responsive(mobile) {
+            justify-content: center;
+        }
+    }
+}
+
+// Category element
+.category {
+    padding: 10px 20px;
+    border: 1px solid $gray-300;
+    border-radius: $border-radius;
+    background-color: transparent;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: $text-secondary;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    @include responsive(small-mobile) {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    &:hover {
+        color: $primary-color;
+        border-color: $primary-color;
+    }
+
+    &--active {
+        color: $primary-color;
+        border-color: $primary-color;
+    }
+}
+
+// Search block
+.controls__search {
+    position: relative;
+    width: 315px;
+
+    @include responsive(mobile) {
+        width: 100%;
+    }
+}
+
+.search {
+    &__input {
+        width: 100%;
+        padding: 11px 16px 11px 44px;
+        border: 1px solid $gray-300;
+        border-radius: $border-radius;
+        font-family: 'Lato', sans-serif;
+        font-size: 16px;
+        color: $text-primary;
+        background-color: #fff;
+
+        &::placeholder {
+            color: $text-secondary;
+        }
+    }
+
+    &__icon {
+        position: absolute;
+        left: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 18px;
+        height: 18px;
+        pointer-events: none;
+
+        svg {
+            width: 100%;
+            height: 100%;
+            fill: $text-secondary;
+        }
+    }
+}
+
+// Courses block
+.courses {
+    margin-bottom: 80px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+
+        @include responsive(tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include responsive(mobile) {
+            grid-template-columns: 1fr;
+            max-width: 390px;
+            margin: 0 auto;
+            gap: 20px;
+        }
+    }
+}
+
+// Course card block
+.course-card {
+    width: 390px;
+    height: 438px;
+    background: #fff;
+    border: 1px solid $gray-300;
+    border-radius: $border-radius;
+    overflow: hidden;
+    box-shadow: 0 4px 8px $shadow-color;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    @include responsive(mobile) {
+        width: 100%;
+        max-width: 390px;
+        margin: 0 auto;
+    }
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px $shadow-color;
+    }
+
+    &__image {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+    }
+
+    &__content {
+        padding: 24px;
+        height: 198px;
+        display: flex;
+        flex-direction: column;
+
+        @include responsive(small-mobile) {
+            padding: 16px;
+        }
+    }
+
+    &__category {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: $border-radius;
+        font-size: 14px;
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 12px;
+        align-self: flex-start;
+
+        &--marketing {
+            background-color: $marketing-color;
+        }
+
+        &--management {
+            background-color: $management-color;
+        }
+
+        &--hr {
+            background-color: $hr-color;
+        }
+
+        &--design {
+            background-color: $design-color;
+        }
+
+        &--development {
+            background-color: $development-color;
+        }
+    }
+
+    &__title {
+        font-weight: 700;
+        font-size: 20px;
+        color: $text-primary;
+        margin-bottom: 20px;
+        line-height: 1.4;
+        flex-grow: 1;
+
+        @include responsive(small-mobile) {
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+    }
+
+    &__footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__price {
+        font-weight: 700;
+        font-size: 18px;
+        color: $secondary-color;
+
+        @include responsive(small-mobile) {
+            font-size: 16px;
+        }
+    }
+
+    &__instructor {
+        font-weight: 400;
+        font-size: 18px;
+        color: $text-secondary;
+
+        @include responsive(small-mobile) {
+            font-size: 16px;
+        }
+    }
+}
+
+// Load more block
+.load-more {
+    text-align: center;
+    margin-bottom: 120px;
+
+    &__button {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 40px;
+        border: 1px solid $primary-color;
+        border-radius: $border-radius;
+        background-color: transparent;
+        font-family: 'Lato', sans-serif;
+        font-weight: 700;
+        font-size: 16px;
+        color: $load-more-color;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+            background-color: $primary-color;
+            color: #fff;
+        }
+    }
+
+    &__icon {
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
+    }
+}
+
+// No results block
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    grid-column: 1 / -1;
+
+    &__title {
+        font-weight: 700;
+        font-size: 24px;
+        color: $text-secondary;
+        margin-bottom: 16px;
+    }
+
+    &__text {
+        font-weight: 400;
+        font-size: 18px;
+        color: $text-secondary;
+    }
+}

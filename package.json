@@ -1,0 +1,17 @@
+{
+  "name": "course-catalog",
+  "version": "1.0.0",
+  "description": "Course catalog with search and filters",
+  "scripts": {
+    "scss": "sass scss/style.scss css/style.css --watch",
+    "scss:build": "sass scss/style.scss css/style.css --style=compressed",
+    "dev": "live-server --port=3000",
+    "start": "npm run scss & npm run dev",
+    "predeploy": "npm run build",
+    "vercel-build": "npm run build"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "sass": "^1.69.0"
+  }
+}
